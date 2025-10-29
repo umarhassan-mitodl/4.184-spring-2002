@@ -4,8 +4,6 @@ description: 2D Shaper Tutorial
 file: /courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/fd35f8b89b3964aafd32fa7fadd622af_shaper2dtutorial.pdf
 file_size: 234389
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

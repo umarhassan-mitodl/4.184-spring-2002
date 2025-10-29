@@ -4,8 +4,6 @@ description: Pin Up 2 Presentations
 file: /courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/f163515ad30577fa1a26049dd4d5f782_pinup2presentations.pdf
 file_size: 222219
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

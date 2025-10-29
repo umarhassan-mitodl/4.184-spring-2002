@@ -4,8 +4,6 @@ description: 3D Shaper Tutorial Exercise 6a, 6b, 6c, 6d, 6e, 6f, 6g [Solutions]
 file: /courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/dd16449e0ead5b6c2551d1ce28f9027b_3dshaper_ex6.pdf
 file_size: 149395
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

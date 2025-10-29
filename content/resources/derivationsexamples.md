@@ -4,8 +4,6 @@ description: Sample Spatial Relations
 file: /courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/64b34d359461278ec367181f930075fe_derivationsexamples.pdf
 file_size: 311832
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

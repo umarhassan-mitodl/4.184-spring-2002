@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: ''
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Calendar
@@ -33,7 +31,7 @@ Assignments
 Design Problem ({{% resource_link 9c05d0b0-2eac-45d7-aa9d-05f2e954aef4 "PDF" %}})
 {{< tdclose >}}
 {{< tdopen >}}
-Read Terry Knight's [online paper](http://www.mit.edu/~tknight/IJDC/)
+Read Terry Knight's {{% resource_link "c3bd4871-e19b-410b-bb51-0c6f62732b42" "online paper" %}}
 {{< tdclose >}}
 
 {{< trclose >}}
