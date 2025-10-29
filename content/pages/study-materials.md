@@ -2,14 +2,12 @@
 content_type: page
 description: list of useful materials
 draft: false
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Study Materials
 uid: fd8bdfe6-41b9-6841-388b-5be12a75e1ce
 ---
-**Shaper 2D Applet** ([PDF](https://papers.cumincad.org/data/works/att/f542.content.pdf))
+**Shaper 2D Applet** ({{% resource_link "bbce1d71-8c73-465b-89ec-e2884d18a359" "PDF" %}})
 
 **Derivations Examples** ({{% resource_link "64b34d35-9461-278e-c367-181f930075fe" "PDF" %}})
 
